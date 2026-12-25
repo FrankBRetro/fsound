@@ -58,6 +58,8 @@ menu "View"
  item "Farther\t^G" click=m_out
  item "All of it\t^J" click=m_whole
  item "What is chosen\t^D" click=m_chosen
+ line
+ item "Theme..." click=theme_choose
 menu "Window"
  item "Next\t^W" click=win_menu_next
  item "Tile" click=win_menu_tile

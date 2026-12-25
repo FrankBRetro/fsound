@@ -32,6 +32,8 @@ sound is adapted while it plays, so nothing is lost in the file. A plain ST edit
 The clipboard gets `SCRAP.WAV`. What is pasted is made to fit the sound it goes into. Files that are dropped on a window or sent by the desktop are opened.
 `undo.kb` in `FSOUND.INF` is how many kilobytes *Undo* may use, 2048 unless you change it.
 
+*Theme...* chooses the colours and the look of the buttons, for all programs that were made with SpIDE.
+
 ## Scripts
 
 STREX scripts reach FSound at `FSOUND.1`. Places are frames, counted from 0.
