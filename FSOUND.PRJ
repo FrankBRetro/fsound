@@ -1,0 +1,64 @@
+; FSound is a SpIDE project
+project "FSound"
+version "1.0"
+type c
+forms 1
+kind documents
+multitask 1
+file "WAVE.FRM"
+file "KIND.FRM"
+file "INSERT.FRM"
+file "ECHO.FRM"
+file "ABOUT.FRM"
+file "MAIN.C"
+file "EDIT.C"
+file "PORT.C"
+menu "File"
+ item "New\t^N" click=doc_menu_new
+ item "Open...\t^O" click=doc_menu_open
+ line
+ item "Save\t^S" click=doc_menu_save
+ item "Save as...\t^M" click=doc_menu_save_as
+ item "Save the choice..." click=m_save_part
+ line
+ item "Close\t^U" click=doc_menu_close
+ item "Quit\t^Q" click=app_quit
+menu "Edit"
+ item "Undo\t^Z" click=m_undo
+ item "Redo\t^Y" click=m_redo
+ line
+ item "Cut\t^X" click=m_cut
+ item "Copy\t^C" click=m_copy
+ item "Paste\t^V" click=m_paste
+ item "Paste and mix\t^B" click=m_mix
+ item "Delete\tDel" click=m_delete
+ item "Keep only this\t^K" click=m_crop
+ line
+ item "Put in a sound...\t^I" click=m_insert
+ item "Choose all\t^A" click=m_all
+menu "Sound"
+ item "Louder, quieter...\t^E" click=m_gain
+ item "As loud as possible\t^L" click=m_loudest
+ item "Fade in" click=m_fade_in
+ item "Fade out" click=m_fade_out
+ item "Silence" click=m_silence
+ line
+ item "Echo..." click=m_echo
+ item "Backwards\t^R" click=m_reverse
+ item "Softer" click=m_smooth
+ item "Around zero" click=m_centre
+ line
+ item "Kind of sound...\t^T" click=m_kind
+menu "Play"
+ item "Play\t^P" click=m_play
+ item "Stop" click=m_stop
+ item "Over and over" click=m_loop
+menu "View"
+ item "Closer\t^F" click=m_in
+ item "Farther\t^G" click=m_out
+ item "All of it\t^J" click=m_whole
+ item "What is chosen\t^D" click=m_chosen
+menu "Window"
+ item "Next\t^W" click=win_menu_next
+ item "Tile" click=win_menu_tile
+ item "Cascade" click=win_menu_cascade
