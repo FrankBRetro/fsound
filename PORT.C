@@ -87,6 +87,7 @@ static long command(char *cmd, char *arg)
         if (n)
         {
             share_changed(arg);
+            doc_saved(f, arg);
         }
         return n ? STREX_OK : strex_fail("The file can't be written.");
     }
